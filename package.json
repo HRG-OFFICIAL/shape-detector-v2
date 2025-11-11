@@ -1,0 +1,26 @@
+{
+  "name": "shape-detector-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "A personal learning project for exploring image processing and computer vision using OpenCV. Detects and classifies geometric shapes in images.",
+  "keywords": [
+    "opencv",
+    "computer-vision",
+    "image-processing",
+    "shape-detection",
+    "typescript",
+    "learning-project",
+    "opencv.js"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}
